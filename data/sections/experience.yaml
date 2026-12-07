@@ -11,8 +11,13 @@ experience:
   - position: Senior Software Engineer
     company: Nvidia
     year: 2022 - Present
-    summary: >-
-      [Maglev](https://www.nvidia.com/en-us/on-demand/session/gtcfall20-a21846/): Creating MLOps infrastructure for autonomous vehicle development
+    summary: |-
+      - **[MagLev Workflows](https://www.nvidia.com/en-us/on-demand/session/gtcfall20-a21846/)** — Built compute and scheduling infrastructure for NVIDIA's autonomous vehicle development platform, spanning roughly 14,500 GPUs and 160,000 CPU cores across three regions.
+        - Led development of MagLev's Slurm scheduling support, including resource sharing and workflow priorities, and helped bring two new compute regions into production.
+        - Co-led the migration from dedicated compute pools to shared capacity with Slurm fair-share scheduling. Designed and built the scheduling service and integrated it with NVIDIA's biweekly resource allocation process.
+        - Improved scheduling, worker provisioning, and production reliability as the fleet grew, reducing queueing and making better use of shared compute capacity.
+      - **Temporal control plane** — Co-launched a production Temporal control plane in under two months. The launch helped cut ingestion latency from about a day to 20 minutes.
+      - **Agentic Foundations** — Led a six-month, top-priority AV Infrastructure initiative that enabled AI coding agents to run autonomously in approved sandboxes. Shipped a way for service owners to expose existing gRPC APIs as production MCP tools with minimal engineering effort.
   - position: Computer Scientist
     company: Lawrence Livermore Nat'l Lab
     year: 2018 - 2022

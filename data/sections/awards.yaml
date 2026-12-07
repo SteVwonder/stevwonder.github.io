@@ -9,6 +9,12 @@ section:
 
 awards:
   professional:
+    - name: Top Contributor A Rank (Top 10% of Level)
+      issuer: NVIDIA
+      year: 2026
+    - name: Promoted from IC4 to IC5
+      issuer: NVIDIA
+      year: 2024
     - name: "R&D 100 Award - ZFP"
       issuer: "R&D World"
       year: 2023
@@ -21,22 +27,22 @@ awards:
     - year: 2019
       name: Spot Award
       issuer: LLNL ATDM Next Generation Computing Enablement
+  academic:
     - year: 2019
       name: Dissertation Award
       issuer: IEEE Technical Committee on Scalable Computing
     - year: 2016
       name: Best Poster
       issuer: Annual LLNL Poster Symposium
-    - year: 2013
-      name: Undergraduate Student Research Competition Award
-      issuer: ACM
-  academic:
     - year: 2016
       name: Outstanding Graduate Student Award
       issuer: CIS Department
     - year: 2014
       name: Outstanding Senior Student Award
       issuer: CIS Department
+    - year: 2013
+      name: Undergraduate Student Research Competition Award
+      issuer: ACM
     - year: 2013
       name: Outstanding Junior Student Award
       issuer: CIS Department
