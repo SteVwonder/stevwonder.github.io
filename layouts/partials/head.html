@@ -7,7 +7,7 @@
 	<!-- Font Imports -->
 	<link rel="stylesheet" href="https://use.typekit.net/mym7qil.css">
 
-    {{ range $cssName := $.Site.Data.css.themeFiles }}
+    {{ range $cssName := hugo.Data.css.themeFiles }}
     {{ with resources.Get $cssName }}
 	<link rel="stylesheet" href="{{ .RelPermalink }}">
     {{ end }}

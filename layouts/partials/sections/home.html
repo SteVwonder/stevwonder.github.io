@@ -1,4 +1,4 @@
-{{ $sections:= site.Data.sections }}
+{{ $sections:= hugo.Data.sections }}
 
 {{ $insertLine := false }}
 {{ range $idx, $val := sort $sections "section.weight" }}

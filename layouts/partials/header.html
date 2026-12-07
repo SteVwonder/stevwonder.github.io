@@ -21,22 +21,22 @@
 
 		<div class="header-misc order-2 order-lg-last ms-auto">
 		  <div class="d-flex justify-content-center w-100 py-4">
-			<a href="{{ .Site.Data.general.github }}" class="social-icon si-small rounded-circle bg-contrast-200 mx-lg-1 h-bg-github" style="--cnvs-socialicon-border: 0; --cnvs-socialicon-lineheight: 2rem">
+			<a href="{{ hugo.Data.general.github }}" class="social-icon si-small rounded-circle bg-contrast-200 mx-lg-1 h-bg-github" style="--cnvs-socialicon-border: 0; --cnvs-socialicon-lineheight: 2rem">
 			  <i class="fa-brands fa-github"></i>
 			  <i class="fa-brands fa-github"></i>
 			</a>
 
-			<a href="{{ .Site.Data.general.twitter }}" class="social-icon si-small rounded-circle bg-contrast-200 mx-lg-1 h-bg-twitter" style="--cnvs-socialicon-border: 0; --cnvs-socialicon-lineheight: 2rem">
+			<a href="{{ hugo.Data.general.twitter }}" class="social-icon si-small rounded-circle bg-contrast-200 mx-lg-1 h-bg-twitter" style="--cnvs-socialicon-border: 0; --cnvs-socialicon-lineheight: 2rem">
 			  <i class="fa-brands fa-twitter"></i>
 			  <i class="fa-brands fa-twitter"></i>
 			</a>
 
-			<a href="{{ .Site.Data.general.instagram }}" class="social-icon si-small rounded-circle bg-contrast-200 mx-lg-1 h-bg-instagram" style="--cnvs-socialicon-border: 0; --cnvs-socialicon-lineheight: 2rem">
+			<a href="{{ hugo.Data.general.instagram }}" class="social-icon si-small rounded-circle bg-contrast-200 mx-lg-1 h-bg-instagram" style="--cnvs-socialicon-border: 0; --cnvs-socialicon-lineheight: 2rem">
 			  <i class="fa-brands fa-instagram"></i>
 			  <i class="fa-brands fa-instagram"></i>
 			</a>
 
-			<a href="{{ .Site.Data.general.linkedin }}" class="social-icon si-small rounded-circle bg-contrast-200 mx-lg-1 h-bg-linkedin" style="--cnvs-socialicon-border: 0; --cnvs-socialicon-lineheight: 2rem">
+			<a href="{{ hugo.Data.general.linkedin }}" class="social-icon si-small rounded-circle bg-contrast-200 mx-lg-1 h-bg-linkedin" style="--cnvs-socialicon-border: 0; --cnvs-socialicon-lineheight: 2rem">
 			  <i class="fa-brands fa-linkedin"></i>
 			  <i class="fa-brands fa-linkedin"></i>
 			</a>
@@ -47,7 +47,7 @@
 			 ============================================= -->
 		<nav class="primary-menu order-last order-lg-2">
 
-          {{ $sections:= site.Data.sections }}
+          {{ $sections:= hugo.Data.sections }}
           {{ if $sections }}
 		  <ul class="menu-container one-page-menu" data-easing="easeOutExpo" data-speed="1250" data-offset="0">
             {{ range (where (sort $sections "section.weight") ".section.enable" true) }}
