@@ -5,4 +5,8 @@
 	Overwriting Default Theme Styles for Better Handling Updates
 -----------------------------------------------------------------*/
 
-
+#section-experience .toggle-content li > ul {
+  margin-inline-start: 1.5rem;
+  padding-inline-start: 1rem;
+  list-style: circle outside;
+}
